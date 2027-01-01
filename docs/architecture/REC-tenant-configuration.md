@@ -1,0 +1,2 @@
+# REC — Plan de recette
+Cas obligatoires: P1 valide, P2 hors limite, P3 sans approbation, P4 client, contournement API, accès intertenant, changement A sans impact B, concurrence, replay, date effet, règle obligatoire, rollback, extension dépasse quota, migration compatible, panne audit. PV par campagne et commit, preuves indépendantes Sentinelle, aucune promotion automatique PROD. Tous NOT_RUN.
