@@ -20,3 +20,6 @@ Architecte maintient une politique commune, sans imposer Angular aux moteurs. Le
 
 ## Déploiement progressif
 Pilote sur copie du candidat BA Banking Assistant, pas sur la branche R84 utilisée en REC. Conserver les CI existantes. Étendre à Citadel et Atlas, puis aux autres projets par profil. Aucun déclencheur GitHub Actions ajouté par cet incrément ; pas de job supplémentaire, achat ou abonnement engagé. Avant activation, vérifier quotas et obtenir accord sponsor pour tout engagement financier.
+
+## Incrément V0.2 — analyse locale complémentaire
+01/01/2027 : module `devsecops.deep_scan` centralisé dans Architecte. Analyse AST Python ciblée, syntaxe JS Node sans exécution du code candidat et indicateurs lexicaux JS/workflow, signatures de secrets étendues et littéraux potentiels masqués. Lecture objets Git, bornes de fichiers/octets/commits/constats, sélection de snapshots ou ancêtres atteignables avec limites explicites. Le rapport est un contrôle de revue, pas une preuve SAST exhaustive ou de validité de secrets. Aucune exclusion générale des fixtures ; qualification indépendante et outils spécialisés restent requis. [Rapport](../qa/TECH-IND-006-deep-scan.md) et candidat BABA PR #38 (épinglage CI) ; Sentinelle doit reprovisionner le profil sur le nouveau SHA, pas transférer un visa.

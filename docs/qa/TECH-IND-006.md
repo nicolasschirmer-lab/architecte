@@ -28,3 +28,6 @@ Reconstitution par le connecteur des trois blobs du dépôt Architecte à `457ff
 ## Reste à faire
 Pilote prospectif sur SHA de BA Banking Assistant (hors R84 active), lock reproductible de Playwright, signatures de secrets étendues, SAST/SCA et sources de vulnérabilités maintenues, SBOM CycloneDX/SPDX et preuve du lien à l'artefact, procédures de traitement, CI et qualification indépendante Sentinelle. Étendre l'audit aux autres projets du portefeuille et aux paramètres GitHub accessibles ; ne pas déduire une absence d'un 404.
 Verdict : GO prototype local sur périmètre testé ; NO-GO exploitation et NO-GO clôture PBI. Aucune fusion, aucun déploiement, aucun nouveau workflow automatique.
+
+## Complément — incrément 4
+[Analyse statique ciblée, secrets et correctif CI](TECH-IND-006-deep-scan.md) : 38/38 tests locaux Architecte, quatre arbres BABA vérifiés, six références d'actions corrigées sur un nouveau candidat, aucun secret littéral confirmé par ce contrôle limité. SAST complet, historique distant et qualification indépendante restent en attente.
