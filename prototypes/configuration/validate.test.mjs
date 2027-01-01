@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {validateValue} from './validate.mjs';
+const entry={valueType:'integer',constraints:{minimum:10,maximum:250}};
+test('inclusive bounds',()=>{for(const v of [10,250]) assert.equal(validateValue(entry,v).valid,true)});
+test('outside bounds',()=>{for(const v of [9,251]) assert.equal(validateValue(entry,v).valid,false)});
+test('invalid numeric types',()=>{for(const v of [NaN,Infinity,true,'10',10.5,Number.MAX_SAFE_INTEGER+1]) assert.equal(validateValue(entry,v).valid,false)});
+test('unknown constraint denied',()=>assert.equal(validateValue({...entry,constraints:{pattern:'x'}},10).valid,false));
+test('inconsistent bounds',()=>assert.equal(validateValue({...entry,constraints:{minimum:20,maximum:10}},15).valid,false));
+test('enum membership',()=>{const e={valueType:'string',constraints:{enum:['A','B']}};assert.equal(validateValue(e,'A').valid,true);assert.equal(validateValue(e,'C').valid,false)});
+test('unicode length',()=>assert.equal(validateValue({valueType:'string',constraints:{maxLength:1}},'😀').valid,true));
+test('structured values denied',()=>assert.equal(validateValue({valueType:'object'},{}).valid,false));
+test('no activation',()=>assert.equal(validateValue(entry,10).activationAuthorized,false));
