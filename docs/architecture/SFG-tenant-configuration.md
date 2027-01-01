@@ -1,0 +1,2 @@
+# SFG — Gouvernance des paramétrages
+P0: isolation des évolutions par client. Acteurs: administrateur client, utilisateur habilité, éditeur, approbateur indépendant. Classes P1 libre, P2 encadré, P3 supervisé, P4 éditeur. Catalogue par application, autonomie selon contrat, simulation selon criticité, activation ciblée, historique et retour arrière. Aucun accès interclient. Critères: modification A sans changement observable B; refus P4 client; P3 sans approbation refusé; règles obligatoires non désactivables. Référence BaBanking #43 et ADR tenant configuration.
