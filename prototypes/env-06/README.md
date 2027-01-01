@@ -1,0 +1,2 @@
+# Contrat profil qualification
+Brouillon de schéma JSON pour échange avec Sentinelle, pas un moteur. Les tests requis sont tous bloquants dans cette version minimale. Les portes humaines sont imposées par politique centrale, non configurables dans le profil. Le schéma ne valide ni identité ni preuve; contrôles serveur et registre de profils signés nécessaires. Aucun test exécuté. Aucun déploiement.
