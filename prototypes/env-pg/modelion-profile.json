@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "project": "modelion",
+  "repository": "nicolasschirmer-lab/modelion",
+  "development_branch": "feature/s0-knowledge-patrimony",
+  "environment": "REC",
+  "commit_required": true,
+  "migrations": [
+    "schema.sql",
+    "002-lifecycle.sql",
+    "003-revocation.sql",
+    "004-decision-ledger.sql",
+    "005-atomic-revocation.sql",
+    "006-privileges.sql",
+    "007-execution-boundary.sql"
+  ],
+  "tests": [
+    "test-isolation.sql",
+    "test-privileges.sql"
+  ],
+  "directory": "prototypes/patrimony",
+  "qualification": "NO_GO"
+}
