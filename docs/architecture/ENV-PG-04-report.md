@@ -1,0 +1,2 @@
+# ENV-PG-04 — PV automatique (socle)
+Générateur JSON de PV préparatoire: projet, REC, commit déclaré, image déclarée, horodatage, empreintes des fichiers locaux, NOT_RUN. Aucun résultat déduit des empreintes. Trois tests unitaires codés, non exécutés. Identité, commit et image non attestés; collecte des résultats réels, durées, erreurs, nettoyage, signature et qualification Sentinelle à implémenter. Aucun GO possible. Aucun CI lancé.
