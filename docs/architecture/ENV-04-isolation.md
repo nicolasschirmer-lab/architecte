@@ -1,0 +1,6 @@
+# ENV-04 — Isolation renforcée
+Prototype distinct de ENV-02. Données et secrets factices uniquement. Aucun port publié. Volumes nommés par projet Compose; initialisation ponctuelle avec capacité CHOWN, service non-root. Tests de séparation des marqueurs DEV/REC. Les secrets Compose locaux sont des fichiers montés, pas un coffre-fort de production. L'accès administrateur Docker reste privilégié; la séparation de production exige une frontière d'infrastructure.
+## Reverse proxy cible
+HTTPS 443, HTTP 80 pour redirection si nécessaire; routage par noms DNS, liste explicite des services autorisés, TLS, aucun accès direct aux bases. Séparer proxy de production et hors production. Citadel assure authentification et autorisations, Argos collecte télémétrie sans secrets. Aucun proxy installé ici.
+## Qualification
+Exécuter sh prototypes/env-04/verify.sh sur hôte de test autorisé, sans données réelles. Attention: le script supprime les volumes de ses projets de test env04-dev et env04-rec; utiliser exclusivement un runner jetable dédié. Ajouter tests de réseau bidirectionnels, accès API intertenant, permissions, rotation des secrets et CI. Aucun test exécuté à la rédaction. Aucun coût, fusion ou déploiement autorisé.
