@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Parameter catalog entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "key",
+    "application",
+    "version",
+    "class",
+    "owner",
+    "valueType",
+    "approval",
+    "rollback"
+  ],
+  "properties": {
+    "key": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]{1,127}$"
+    },
+    "application": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "class": {
+      "enum": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    "owner": {
+      "enum": [
+        "CLIENT",
+        "EDITOR"
+      ]
+    },
+    "valueType": {
+      "enum": [
+        "string",
+        "integer",
+        "number",
+        "boolean",
+        "object",
+        "array"
+      ]
+    },
+    "approval": {
+      "enum": [
+        "CLIENT_SELF",
+        "CLIENT_ADMIN",
+        "EDITOR_APPROVAL",
+        "EDITOR_ONLY"
+      ]
+    },
+    "rollback": {
+      "enum": [
+        "VERSION_RESTORE",
+        "MANUAL_REVIEW"
+      ]
+    },
+    "sensitive": {
+      "type": "boolean"
+    },
+    "constraints": {
+      "type": "object"
+    },
+    "effectiveAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "class": {
+            "const": "P1"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "owner": {
+            "const": "CLIENT"
+          },
+          "approval": {
+            "const": "CLIENT_SELF"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "class": {
+            "const": "P2"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "owner": {
+            "const": "CLIENT"
+          },
+          "approval": {
+            "const": "CLIENT_ADMIN"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "class": {
+            "const": "P3"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "approval": {
+            "const": "EDITOR_APPROVAL"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "class": {
+            "const": "P4"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "owner": {
+            "const": "EDITOR"
+          },
+          "approval": {
+            "const": "EDITOR_ONLY"
+          }
+        }
+      }
+    }
+  ]
+}
