@@ -1,0 +1,14 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {simulateCommission as simulate} from './simulate-commission.mjs';
+const run=(volumeCents,currentBps,proposedBps)=>simulate({volumeCents,currentBps,proposedBps});
+test('annual commission comparison',()=>{const r=run(500000000,75,90);assert.equal(r.currentCommissionCents,'3750000');assert.equal(r.proposedCommissionCents,'4500000');assert.equal(r.deltaCents,'750000');assert.equal(r.rateDeltaBps,15)});
+test('negative delta',()=>assert.equal(run(100000,100,50).deltaCents,'-500'));
+test('unchanged rate',()=>assert.equal(run(100000,75,75).deltaCents,'0'));
+test('zero volume',()=>assert.equal(run(0,75,90).deltaCents,'0'));
+test('zero rate',()=>assert.equal(run(100000,0,0).proposedCommissionCents,'0'));
+test('half cent rounds up',()=>assert.equal(run(50,100,100).currentCommissionCents,'1'));
+test('below half cent rounds down',()=>assert.equal(run(49,100,100).currentCommissionCents,'0'));
+test('maximum safe integer volume',()=>assert.equal(run(Number.MAX_SAFE_INTEGER,10000,10000).currentCommissionCents,String(Number.MAX_SAFE_INTEGER)));
+test('invalid inputs',()=>{for(const args of [[-1,75,90],[1,-1,90],[1,75,10001],[1.5,75,90],[1,NaN,90],[1,75,Infinity],['100',75,90],[Number.MAX_SAFE_INTEGER+1,75,90]]) assert.equal(run(...args).valid,false)});
+test('simulation never activates',()=>{const r=run(100000,75,90);assert.equal(r.activationAuthorized,false);assert.equal(r.qualification,'NO_GO')});
