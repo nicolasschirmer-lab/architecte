@@ -1,0 +1,31 @@
+services:
+  probe:
+    image: python:3.12-alpine
+    user: "65534:65534"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    command: ["python", "-c", "import time; time.sleep(3600)"]
+    volumes:
+      - data:/data
+    secrets:
+      - marker
+    networks: [private]
+  init:
+    image: python:3.12-alpine
+    user: "0:0"
+    read_only: true
+    cap_drop: [ALL]
+    cap_add: [CHOWN]
+    command: ["python", "-c", "import os; os.chown('/data',65534,65534)"]
+    volumes:
+      - data:/data
+    network_mode: none
+volumes:
+  data:
+networks:
+  private:
+    internal: true
+secrets:
+  marker:
+    file: ${MARKER_FILE:?set synthetic marker path}
