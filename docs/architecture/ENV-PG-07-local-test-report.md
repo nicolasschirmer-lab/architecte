@@ -1,0 +1,3 @@
+# ENV-PG-07 — PV technique local
+Commit source 33ae3bf97467770f368d67578c29874f40a86dcd. Quatre fichiers récupérés puis reproduits localement avec git hash-object identique aux blobs GitHub: report.py 281e6b67bc4666ab1004a0462189df855db5171f; test_report.py 8d9f4e4f0946b3104dcd4fdf09fdc92eb47e80b3; validate_profile.py e660d9b1ef80b3f459f4b713ef99d3c061fa93fc; test_validate_profile.py 16038bc819348e6d738ae13016e7e4e6ae58898c.
+Python 3.13.5; python -m unittest discover -v: Ran 8 tests in 0.025s; OK. Tests: draft_never_qualifies, empty_campaign, invalid_commit, duplicate, order, prod, symlink, traversal. Docker, psql, postgres absents (command -v). Aucun test SQL ni CI. PV déclaratif non signé, qualification indépendante non réalisée, NO_GO global. Aucun déploiement.
