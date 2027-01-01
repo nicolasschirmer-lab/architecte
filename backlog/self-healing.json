@@ -1,0 +1,20 @@
+{
+  "source": "BaBanking feature/portfolio-registry backlog/self-healing.json",
+  "items": [
+    {
+      "ref": "SH-003",
+      "owner": "ARCHITECTE",
+      "title": "Impact analysis and isolated patch",
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "ref": "SH-TEC-08",
+      "owner": "ARCHITECTE",
+      "title": "Correctifs signés et compatibles",
+      "roadmapSprint": 2,
+      "priority": "P0",
+      "status": "planned"
+    }
+  ]
+}
