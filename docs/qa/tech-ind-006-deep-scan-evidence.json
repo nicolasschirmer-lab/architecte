@@ -1,0 +1,554 @@
+{
+  "schema": "architecte-deep-scan-evidence-v1",
+  "date": "2027-01-01",
+  "repository": "nicolasschirmer-lab/BaBanking",
+  "scope": "Four verified source trees, local reconstructed Git commits; not full repository history",
+  "qualification": "NOT_GRANTED",
+  "snapshots": [
+    {
+      "label": "R84",
+      "sourceCommit": "d89814d59c59b193c7b16c8e0cb1233751d0aad7",
+      "findings": [
+        {
+          "line": 13,
+          "path": ".github/workflows/ba-banking-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 14,
+          "path": ".github/workflows/ba-banking-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 23,
+          "path": ".github/workflows/ba-banking-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 13,
+          "path": ".github/workflows/ba-browser-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 14,
+          "path": ".github/workflows/ba-browser-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 20,
+          "path": ".github/workflows/ba-browser-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 639,
+          "path": "docs/qa/portfolio-history-audit-57.json",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 1,
+          "path": "editor.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 17,
+          "path": "finance-ui.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 120,
+          "path": "portfolio_server/audit_history.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 131,
+          "path": "portfolio_server/audit_history.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 143,
+          "path": "portfolio_server/baseline.py",
+          "rule": "PYTHON_DYNAMIC_SQL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 129,
+          "path": "portfolio_server/store.py",
+          "rule": "PYTHON_DYNAMIC_SQL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 224,
+          "path": "portfolio_server/test_sync.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 250,
+          "path": "portfolio_server/test_sync.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 9,
+          "path": "scripts/portfolio-service-client.mjs",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 19,
+          "path": "toolbox.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        }
+      ],
+      "jsFiles": 68,
+      "localCommits": [
+        "d9480156cb2914c8880c3171952dec733fd98e39"
+      ],
+      "pythonFiles": 9,
+      "regularBlobsScanned": 173,
+      "trackedEntries": 173,
+      "tree": "3461adcb1decda52cbc6ac97d99591d1f1e2c101",
+      "unscanned": [
+        {
+          "path": "icon-192.png",
+          "rule": "BINARY_NO_TEXT_OR_AST_SCAN",
+          "severity": "REVIEW"
+        },
+        {
+          "path": "icon-512.png",
+          "rule": "BINARY_NO_TEXT_OR_AST_SCAN",
+          "severity": "REVIEW"
+        }
+      ],
+      "workflowFiles": 2,
+      "ruleCounts": {
+        "WORKFLOW_ACTION_NOT_SHA_PINNED": 6,
+        "CREDENTIAL_LITERAL_REVIEW": 6,
+        "JS_HTML_SINK": 3,
+        "PYTHON_DYNAMIC_SQL_REVIEW": 2
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "label": "R85",
+      "sourceCommit": "a968fd53d4d42d192e33ab899f607ca499271959",
+      "findings": [
+        {
+          "line": 13,
+          "path": ".github/workflows/ba-banking-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 14,
+          "path": ".github/workflows/ba-banking-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 23,
+          "path": ".github/workflows/ba-banking-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 13,
+          "path": ".github/workflows/ba-browser-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 14,
+          "path": ".github/workflows/ba-browser-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 20,
+          "path": ".github/workflows/ba-browser-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 639,
+          "path": "docs/qa/portfolio-history-audit-57.json",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 1,
+          "path": "editor.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 17,
+          "path": "finance-ui.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 120,
+          "path": "portfolio_server/audit_history.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 131,
+          "path": "portfolio_server/audit_history.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 143,
+          "path": "portfolio_server/baseline.py",
+          "rule": "PYTHON_DYNAMIC_SQL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 129,
+          "path": "portfolio_server/store.py",
+          "rule": "PYTHON_DYNAMIC_SQL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 224,
+          "path": "portfolio_server/test_sync.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 250,
+          "path": "portfolio_server/test_sync.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 9,
+          "path": "scripts/portfolio-service-client.mjs",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 19,
+          "path": "toolbox.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        }
+      ],
+      "jsFiles": 68,
+      "localCommits": [
+        "222d83fed09a130059d9a4abc44e0322f0820360"
+      ],
+      "pythonFiles": 9,
+      "regularBlobsScanned": 173,
+      "trackedEntries": 173,
+      "tree": "f6f20f876e4ac313973cb606833b6faa425c1568",
+      "unscanned": [
+        {
+          "path": "icon-192.png",
+          "rule": "BINARY_NO_TEXT_OR_AST_SCAN",
+          "severity": "REVIEW"
+        },
+        {
+          "path": "icon-512.png",
+          "rule": "BINARY_NO_TEXT_OR_AST_SCAN",
+          "severity": "REVIEW"
+        }
+      ],
+      "workflowFiles": 2,
+      "ruleCounts": {
+        "WORKFLOW_ACTION_NOT_SHA_PINNED": 6,
+        "CREDENTIAL_LITERAL_REVIEW": 6,
+        "JS_HTML_SINK": 3,
+        "PYTHON_DYNAMIC_SQL_REVIEW": 2
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "label": "PR37",
+      "sourceCommit": "cdc124fea340cb77215323d973970d2683f01bcf",
+      "findings": [
+        {
+          "line": 13,
+          "path": ".github/workflows/ba-banking-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 14,
+          "path": ".github/workflows/ba-banking-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 23,
+          "path": ".github/workflows/ba-banking-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 13,
+          "path": ".github/workflows/ba-browser-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 16,
+          "path": ".github/workflows/ba-browser-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 32,
+          "path": ".github/workflows/ba-browser-tests.yml",
+          "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 639,
+          "path": "docs/qa/portfolio-history-audit-57.json",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 1,
+          "path": "editor.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 17,
+          "path": "finance-ui.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 120,
+          "path": "portfolio_server/audit_history.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 131,
+          "path": "portfolio_server/audit_history.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 143,
+          "path": "portfolio_server/baseline.py",
+          "rule": "PYTHON_DYNAMIC_SQL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 129,
+          "path": "portfolio_server/store.py",
+          "rule": "PYTHON_DYNAMIC_SQL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 224,
+          "path": "portfolio_server/test_sync.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 250,
+          "path": "portfolio_server/test_sync.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 9,
+          "path": "scripts/portfolio-service-client.mjs",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 19,
+          "path": "toolbox.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        }
+      ],
+      "jsFiles": 68,
+      "localCommits": [
+        "915ac916908a164583c7f1625fca54aa3ce5bbdd"
+      ],
+      "pythonFiles": 9,
+      "regularBlobsScanned": 176,
+      "trackedEntries": 176,
+      "tree": "b41267f2ea90cbf2e6561cbd91d4923929fb875f",
+      "unscanned": [
+        {
+          "path": "icon-192.png",
+          "rule": "BINARY_NO_TEXT_OR_AST_SCAN",
+          "severity": "REVIEW"
+        },
+        {
+          "path": "icon-512.png",
+          "rule": "BINARY_NO_TEXT_OR_AST_SCAN",
+          "severity": "REVIEW"
+        }
+      ],
+      "workflowFiles": 2,
+      "ruleCounts": {
+        "WORKFLOW_ACTION_NOT_SHA_PINNED": 6,
+        "CREDENTIAL_LITERAL_REVIEW": 6,
+        "JS_HTML_SINK": 3,
+        "PYTHON_DYNAMIC_SQL_REVIEW": 2
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "label": "PR38",
+      "sourceCommit": "aa5a0f1cd6cc67ca2c22936bc7fd5615d4a57015",
+      "findings": [
+        {
+          "line": 639,
+          "path": "docs/qa/portfolio-history-audit-57.json",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 1,
+          "path": "editor.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 17,
+          "path": "finance-ui.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 120,
+          "path": "portfolio_server/audit_history.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 131,
+          "path": "portfolio_server/audit_history.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 143,
+          "path": "portfolio_server/baseline.py",
+          "rule": "PYTHON_DYNAMIC_SQL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 129,
+          "path": "portfolio_server/store.py",
+          "rule": "PYTHON_DYNAMIC_SQL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 224,
+          "path": "portfolio_server/test_sync.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 250,
+          "path": "portfolio_server/test_sync.py",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 9,
+          "path": "scripts/portfolio-service-client.mjs",
+          "rule": "CREDENTIAL_LITERAL_REVIEW",
+          "severity": "REVIEW"
+        },
+        {
+          "line": 19,
+          "path": "toolbox.js",
+          "rule": "JS_HTML_SINK",
+          "severity": "REVIEW"
+        }
+      ],
+      "jsFiles": 68,
+      "localCommits": [
+        "ee8ba194267c298ef64eb8122f5412586e0cecf6"
+      ],
+      "pythonFiles": 9,
+      "regularBlobsScanned": 177,
+      "trackedEntries": 177,
+      "tree": "c01cc667450cf46dfdc58f07ac268c83696e3005",
+      "unscanned": [
+        {
+          "path": "icon-192.png",
+          "rule": "BINARY_NO_TEXT_OR_AST_SCAN",
+          "severity": "REVIEW"
+        },
+        {
+          "path": "icon-512.png",
+          "rule": "BINARY_NO_TEXT_OR_AST_SCAN",
+          "severity": "REVIEW"
+        }
+      ],
+      "workflowFiles": 2,
+      "ruleCounts": {
+        "CREDENTIAL_LITERAL_REVIEW": 6,
+        "JS_HTML_SINK": 3,
+        "PYTHON_DYNAMIC_SQL_REVIEW": 2
+      },
+      "status": "REVIEW_REQUIRED"
+    }
+  ],
+  "triage": [
+    {
+      "rule": "CREDENTIAL_LITERAL_REVIEW",
+      "observationsPerTree": 6,
+      "disposition": "MANUAL_REVIEW_NO_ACTUAL_LITERAL_TOKEN_IDENTIFIED",
+      "detail": "3 authorization state markers; 3 header scheme prefixes with separate runtime credential. No actual literal token reproduced."
+    },
+    {
+      "rule": "PYTHON_DYNAMIC_SQL_REVIEW",
+      "observationsPerTree": 2,
+      "disposition": "CONSTANT_SCHEMA_AND_INTEGER_CONSTANTS_REVIEWED",
+      "detail": "No user-controlled interpolation observed at these two initialization call sites."
+    },
+    {
+      "rule": "JS_HTML_SINK",
+      "observationsPerTree": 3,
+      "disposition": "REVIEW_REQUIRED",
+      "detail": "Two fixed markup locations; toolbox computed HTML uses escaped metrics/errors and numeric formatting; targeted negative browser tests required. No exploit demonstrated."
+    },
+    {
+      "rule": "WORKFLOW_ACTION_NOT_SHA_PINNED",
+      "observationsBefore": 6,
+      "observationsAfter": 0,
+      "disposition": "CORRECTIVE_CANDIDATE_LOCAL_VERIFIED",
+      "pullRequest": "https://github.com/nicolasschirmer-lab/BaBanking/pull/38"
+    },
+    {
+      "rule": "BINARY_NO_TEXT_OR_AST_SCAN",
+      "observationsPerTree": 2,
+      "disposition": "UNSCANNED_TEXT_AST",
+      "detail": "ASCII signature scan performed, no arbitrary compression/metadata decoding."
+    }
+  ],
+  "limits": [
+    "No full Git history, no uncommitted source, no secret validity or rotation claim",
+    "Python AST rule subset, JS syntax/regex only; no full parser/dataflow SAST",
+    "No independent CI, browser or vulnerability qualification; no vendor tool installed"
+  ]
+}
