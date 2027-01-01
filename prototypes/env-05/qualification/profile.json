@@ -1,0 +1,27 @@
+{
+  "profile": "ENV05",
+  "version": "0.1",
+  "required": [
+    "sqlite-restore",
+    "postgres-restore",
+    "postgres-pitr",
+    "docker-rollback",
+    "NEG-01",
+    "NEG-02",
+    "NEG-03",
+    "NEG-04",
+    "NEG-05",
+    "NEG-06",
+    "NEG-07",
+    "NEG-08",
+    "NEG-09",
+    "NEG-10",
+    "NEG-11",
+    "NEG-12",
+    "NEG-13",
+    "NEG-14",
+    "NEG-15",
+    "NEG-16"
+  ],
+  "policy": "all-required-pass; independent verification required"
+}
