@@ -1,0 +1,21 @@
+services:
+  probe:
+    image: python:3.12-alpine
+    user: "65534:65534"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      ENV_NAME: ${ENV_NAME:?set ENV_NAME}
+    command: ["python", "-u", "-c", "import os; from http.server import BaseHTTPRequestHandler, HTTPServer; H=type('H',(BaseHTTPRequestHandler,),{'do_GET':lambda s:(s.send_response(200),s.end_headers(),s.wfile.write(os.environ['ENV_NAME'].encode()))}); HTTPServer(('0.0.0.0',8080),H).serve_forever()"]
+    networks: [private]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080',timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    mem_limit: 128m
+    cpus: 0.25
+networks:
+  private:
+    internal: true
