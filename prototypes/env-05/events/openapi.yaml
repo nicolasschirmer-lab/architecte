@@ -1,0 +1,40 @@
+openapi: 3.1.0
+info:
+  title: Recovery evidence ingress (draft)
+  version: 1.0.0
+paths:
+  /v1/recovery-events:
+    post:
+      security:
+        - serviceOAuth: [recovery:write]
+      parameters:
+        - in: header
+          name: X-Event-Signature
+          required: true
+          schema: {type: string}
+        - in: header
+          name: X-Signature-Timestamp
+          required: true
+          schema: {type: string, format: date-time}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: './recovery-event.schema.json'
+      responses:
+        '202': {description: Authenticated event durably accepted or identical duplicate}
+        '400': {description: Invalid event}
+        '401': {description: Invalid authentication or signature}
+        '403': {description: Tenant or project not authorized}
+        '409': {description: Conflicting event identity}
+        '503': {description: Temporary failure; retry with same event identity}
+components:
+  securitySchemes:
+    serviceOAuth:
+      type: oauth2
+      flows:
+        clientCredentials:
+          tokenUrl: https://identity.example.invalid/token
+          scopes:
+            recovery:write: Submit recovery evidence
