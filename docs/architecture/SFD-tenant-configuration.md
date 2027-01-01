@@ -1,0 +1,2 @@
+# SFD — Paramétrages
+PAR-F01 catalogue et classification; F02 consultation filtrée; F03 brouillon versionné; F04 validation typée et contraintes; F05 simulation; F06 approbation distincte P3; F07 activation atomique tenant/application avec date effet; F08 rollback compatible; F09 historique; F10 extensions isolées. P4 éditeur habilité uniquement; P1/P2 selon droits et limites. Refus par défaut; concurrence via version attendue; pas de modification directe SQL. Tests interclients obligatoires.
