@@ -1,0 +1,4 @@
+# ENV-02 — Prototype local
+Deux projets Compose indépendants DEV et REC, réseau interne distinct, aucun port publié, utilisateur non-root, limites ressources et healthcheck. Données synthétiques uniquement.
+Prérequis Docker Engine et Compose v2 avec --wait. Exécuter depuis ce dossier : sh verify.sh. Le script laisse les conteneurs en place pour inspection. Nettoyage : ENV_NAME=dev docker compose -p env02-dev down ; ENV_NAME=rec docker compose -p env02-rec down.
+Le tag Python est provisoire : figer le digest après validation avant promotion. Le téléchargement de l'image nécessite un accès réseau et doit respecter les quotas et autorisations. Aucun secret ni stockage persistant dans ce prototype; isolation des volumes et des identités applicatives à traiter ENV-04. Le test négatif couvre DEV vers REC uniquement. Aucun test Docker exécuté à la rédaction; qualification indépendante requise. Aucun déploiement distant.
