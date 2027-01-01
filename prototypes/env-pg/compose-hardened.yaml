@@ -1,0 +1,27 @@
+services:
+  db:
+    image: ${PG_IMAGE:?Supply approved postgres image digest}
+    environment:
+      POSTGRES_USER: recipe_admin
+      POSTGRES_PASSWORD_FILE: /run/secrets/recipe_password
+      POSTGRES_DB: recipe
+    secrets: [recipe_password]
+    networks: [private]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U recipe_admin -d recipe"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    mem_limit: 512m
+    cpus: 1
+    pids_limit: 128
+    security_opt: ["no-new-privileges:true"]
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+networks:
+  private:
+    internal: true
+secrets:
+  recipe_password:
+    file: ${PG_SECRET_FILE:?Supply ephemeral synthetic secret file}
