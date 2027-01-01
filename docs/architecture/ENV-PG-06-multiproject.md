@@ -1,0 +1,2 @@
+# ENV-PG-06 — profils multiprojets
+Validateur hors ligne des profils REC, ordre migrations/tests, chemins relatifs bornés, refus doublons et liens symboliques. Cinq tests unitaires codés. Le profil Modélion v1 est compatible en structure; validation réelle non exécutée. Le validateur ne lance aucun SQL et ne vérifie ni provenance Git, ni autorisation, ni contenu SQL; risque de modification concurrente, checkout immuable requis. Intégration au runner et PV, profils autres projets, tests réels et qualification indépendante restent à faire. Aucun CI lancé, NO_GO.
