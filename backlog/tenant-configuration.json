@@ -1,0 +1,70 @@
+{
+  "reference": "BaBanking#43",
+  "status": "planned",
+  "sprints": [
+    {
+      "id": "S0",
+      "pbi": [
+        "TEN-EVO-01",
+        "PAR-CATALOG"
+      ],
+      "owners": [
+        "architecte",
+        "atlas"
+      ]
+    },
+    {
+      "id": "S1",
+      "pbi": [
+        "TEN-EVO-02",
+        "PAR-RBAC",
+        "PAR-MODEL"
+      ],
+      "owners": [
+        "citadel",
+        "modelion"
+      ]
+    },
+    {
+      "id": "S2",
+      "pbi": [
+        "TEN-EVO-03",
+        "TEN-EVO-04",
+        "PAR-CONSOLE",
+        "PAR-SIM"
+      ],
+      "owners": [
+        "architecte",
+        "regula"
+      ]
+    },
+    {
+      "id": "S3",
+      "pbi": [
+        "TEN-EVO-05",
+        "TEN-EVO-06",
+        "PAR-AUDIT"
+      ],
+      "owners": [
+        "maestro",
+        "modelion",
+        "argos"
+      ]
+    },
+    {
+      "id": "S4",
+      "pbi": [
+        "TEN-EVO-07",
+        "TEN-EVO-08",
+        "PAR-REC"
+      ],
+      "owners": [
+        "sentinelle",
+        "eclaireur",
+        "atlas",
+        "mercure"
+      ]
+    }
+  ],
+  "qualification": "NO_GO"
+}
